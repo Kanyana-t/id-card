@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Kanyanat Sudchoeichom — Access Card</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 30% 20%, #1b1b1f 0%, #0a0a0c 70%);
+    font-family: 'Inter', sans-serif;
+    padding: 24px;
+  }
+
+  .card {
+    display: flex;
+    width: min(920px, 100%);
+    background: #111114;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow:
+      0 30px 60px rgba(0,0,0,0.55),
+      0 0 0 1px rgba(255,255,255,0.05);
+  }
+
+  .card__photo {
+    flex: 0 0 42%;
+    position: relative;
+    background: #e9e4da;
+  }
+
+  .card__photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .card__info {
+    flex: 1;
+    padding: 48px 44px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 28px;
+  }
+
+  .name {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.1rem;
+    color: #f5f2ea;
+    line-height: 1.15;
+    letter-spacing: 0.2px;
+  }
+
+  .role {
+    margin-top: -14px;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1rem;
+    color: #d6a44e;
+    letter-spacing: 0.3px;
+  }
+
+  .divider {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(to right, rgba(255,255,255,0.18), rgba(255,255,255,0));
+  }
+
+  .fields {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .field-label {
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    color: #8a8a92;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .field-value {
+    font-size: 1.15rem;
+    color: #f0eee8;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+  }
+
+  .status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: #c9c9ce;
+  }
+
+  .status .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #35d07f;
+    box-shadow: 0 0 8px #35d07f;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 620px) {
+    .card { flex-direction: column; }
+    .card__photo { flex: 0 0 240px; }
+    .card__info { padding: 32px 28px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="card__photo">
+      <img src="assets/snoopy.png" alt="Snoopy relaxing on the beach">
+    </div>
+    <div class="card__info">
+      <div>
+        <div class="name">Kanyanat Sudchoeichom</div>
+        <div class="role">Authorized Administrator</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="fields">
+        <div>
+          <div class="field-label">Server Designation</div>
+          <div class="field-value">Machine-123</div>
+        </div>
+        <div>
+          <div class="field-label">Student ID</div>
+          <div class="field-value">1660700947</div>
+        </div>
+      </div>
+
+      <div class="status">
+        <span class="dot"></span>
+        System Online &bull; Ubuntu 24.04 LTS
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
